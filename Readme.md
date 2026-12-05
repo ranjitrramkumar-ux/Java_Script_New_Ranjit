@@ -23,7 +23,7 @@ run independently with [Node.js](https://nodejs.org/).
 | [`13_Chapter_Functions/`](13_Chapter_Functions/) | Function declarations, parameters, return values, expressions, arrow functions, IIFEs, and spread syntax |
 | [`MY_Learning/`](MY_Learning/) | Additional notes and examples on callbacks and Promises |
 | [`14_Chapter_Var_Let_Const_Hosting_TDZ/`](14_Chapter_Var_Let_Const_Hosting_TDZ/) | `var`, `let`, `const`, hoisting, function hoisting, and the temporal dead zone |
-| [`16_Chapter_Strings/`](16_Chapter_Strings/) | String properties, character access, and searching with string methods |
+| [`16_Chapter_Strings/`](16_Chapter_Strings/) | String declarations, template literals, conversion, properties, character access, and searching |
 | Playwright setup | Browser automation tests and CI configuration |
 
 The identifier exercises include examples of valid and invalid names. Invalid
@@ -141,6 +141,7 @@ node 14_Chapter_Var_Let_Const_Hosting_TDZ/123_Fn_Hosting.js
 node 14_Chapter_Var_Let_Const_Hosting_TDZ/124_Var_TDX.js
 node 14_Chapter_Var_Let_Const_Hosting_TDZ/126.var.js
 node 14_Chapter_Var_Let_Const_Hosting_TDZ/127_TDS_Typeof.js
+node 16_Chapter_Strings/129_String.js
 node 16_Chapter_Strings/130_String_Fn.js
 node 16_Chapter_Strings/131_String_Search.js
 ```
