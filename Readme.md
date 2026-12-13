@@ -23,7 +23,7 @@ run independently with [Node.js](https://nodejs.org/).
 | [`13_Chapter_Functions/`](13_Chapter_Functions/) | Function declarations, parameters, return values, expressions, arrow functions, IIFEs, and spread syntax |
 | [`MY_Learning/`](MY_Learning/) | Additional notes and examples on callbacks and Promises |
 | [`14_Chapter_Var_Let_Const_Hosting_TDZ/`](14_Chapter_Var_Let_Const_Hosting_TDZ/) | `var`, `let`, `const`, hoisting, function hoisting, and the temporal dead zone |
-| [`16_Chapter_Strings/`](16_Chapter_Strings/) | String declarations, template literals, conversion, properties, character access, and searching |
+| [`16_Chapter_Strings/`](16_Chapter_Strings/) | String declarations, template literals, conversion, properties, character access, and searching with `includes()`, `startsWith()`, `endsWith()`, `indexOf()`, and `lastIndexOf()` |
 | Playwright setup | Browser automation tests and CI configuration |
 
 The identifier exercises include examples of valid and invalid names. Invalid
